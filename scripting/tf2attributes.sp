@@ -809,7 +809,7 @@ public int Native_GetSOCAttribs(Handle plugin, int numParams) {
 	int[] iAttribIndices = new int[size];
 	int[] iAttribValues = new int[size];
 	int iCount = GetSOCAttribs(iEntity, iAttribIndices, iAttribValues, size);
-	int written = iCount < size ? iCount : size;
+	int written = iCount > 0 ? (iCount < size ? iCount : size) : 0;
 	SetNativeArray(2, iAttribIndices, written);
 	SetNativeArray(3, iAttribValues, written);	//cast to float on inc side
 	return iCount;
