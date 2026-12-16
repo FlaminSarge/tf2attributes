@@ -64,7 +64,7 @@
 			"CEconItemSchema::GetAttributeDefinition"	//(int), returns CEconItemAttributeDefinition*
 			{
 				"library"			"server"
-				"windows"			"\x55\x8B\xEC\x8B\x55\x08\x85\xD2\x78\x2A\x3B\x91\x2C\x02\x00\x00"
+				"windows"			"\x55\x8B\xEC\x8B\x55\x08\x85\xD2\x78\x2A\x3B\x91\x50\x02\x00\x00"
 				"linux"				"@_ZN15CEconItemSchema22GetAttributeDefinitionEi"
 				"mac"				"@_ZN15CEconItemSchema22GetAttributeDefinitionEi"
 			}
